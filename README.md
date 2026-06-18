@@ -1,0 +1,1 @@
+This Java program generates the Fibonacci sequence up to a user‑specified number of terms and displays the results neatly within console dimensions (80 columns × 25 rows). It uses arrays, loops, and user input handling to calculate each Fibonacci number and formats the output so it wraps correctly across lines without exceeding the terminal size.
