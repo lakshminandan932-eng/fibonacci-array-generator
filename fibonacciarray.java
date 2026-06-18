@@ -1,10 +1,10 @@
 import java.util.Scanner;
 
-public class fibonacciarray  {
+public class fibonacciarray {
     public static void main(String args[]){
         int n,i;
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter the number of fibonacci numbers to be displayed");
+        System.out.println("enter the number of numbers to be displayed");
         n = sc.nextInt();
         int[] fib = new int[n];
 
@@ -40,4 +40,5 @@ public class fibonacciarray  {
         sc.close();
 
     }
+    
 }
